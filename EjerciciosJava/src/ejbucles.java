@@ -383,7 +383,7 @@ public class ejbucles {
             System.out.println("ERROR, INTRODUCE UN NUMERO ENTERO");
             teclado.nextLine();
         }
-        int aux = teclado.nexString();teclado.nextLine();
+        int aux = teclado.nextInt();teclado.nextLine();
         return aux; 
     }
     public static int auxLeerEnteroDivisor(int divisor) {
